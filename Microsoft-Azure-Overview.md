@@ -25,6 +25,17 @@ The latest from Microsoft states that they are having nearly 500+ fortune compan
 * Manufacturing 
 * Government Services
 
+**Microsoft Azure Products & Services:**
 
+Microsoft Azure provides different types of products and services starting from Artificial Intelligence and covers nearly 100+ services, You can get the top used services in the below list, 
 
+> * Artificial Intelligence
+> * Machine Learning
+> * DevOps
+> * Developer Tools
+> * Internet of Things
+> * Networking
+> * Security
+> * Storage
 
+**FREE PDF:** [Microsoft Azure Topics [Latest Updated]](https://www.credosystemz.com/wp-content/uploads/2018/12/Azure-Training-Course-Content.pdf)
